@@ -6,3 +6,14 @@ work/
 __pycache__/
 *.pyc
 .DS_Store
+
+# runtime-данные учёта (не в git)
+*.jsonl
+ocgo_usage*.jsonl
+daily_archive*.jsonl
+daily_archive.bad-*.jsonl
+state_totals.json
+alert_state.json
+.usage_delta_mode
+crontab.new
+crontab.bak-*

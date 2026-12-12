@@ -1,0 +1,6 @@
+{
+ "daily_tokens_limit": 6000000,
+ "stale_minutes": 25,
+ "cooldown_hours": 24,
+ "subscription_warn": {"rolling": 70, "weekly": 85, "monthly": 85}
+}
