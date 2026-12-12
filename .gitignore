@@ -17,3 +17,4 @@ alert_state.json
 .usage_delta_mode
 crontab.new
 crontab.bak-*
+uptime_state.json
