@@ -25,6 +25,7 @@ SITES = [
     ("Свадьба", "https://diantus.mooo.com/svadba/", (200,)),
     ("Свадьба · форма ответов", "https://diantus.mooo.com/svadba/api/stats", (200,)),
     ("Наш день", "https://diantus.mooo.com/den/", (200,)),
+    ("Обучение", "https://diantus.mooo.com/learn/", (200,)),
     ("Портфолио", "https://tfportfolio.mooo.com/", (200,)),
     ("Столярка", "https://stolyarka52.ru/", (200,)),
 ]
