@@ -18,3 +18,6 @@ alert_state.json
 crontab.new
 crontab.bak-*
 uptime_state.json
+
+portfolio_visits.json
+hip_watch.json

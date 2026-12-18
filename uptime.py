@@ -27,7 +27,6 @@ SITES = [
     ("Наш день", "https://diantus.mooo.com/den/", (200,)),
     ("Обучение", "https://diantus.mooo.com/learn/", (200,)),
     ("Портфолио", "https://tfportfolio.mooo.com/", (200,)),
-    ("Столярка", "https://stolyarka52.ru/", (200,)),
 ]
 AUTH_SITES = [
     ("Лимиты (панель)", "https://diantus.mooo.com/limits/"),
